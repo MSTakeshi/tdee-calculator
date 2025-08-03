@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tdee-calculator/static/css/main.467c3bba.css",
+    "main.js": "/tdee-calculator/static/js/main.f422e13d.js",
+    "index.html": "/tdee-calculator/index.html",
+    "main.467c3bba.css.map": "/tdee-calculator/static/css/main.467c3bba.css.map",
+    "main.f422e13d.js.map": "/tdee-calculator/static/js/main.f422e13d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.467c3bba.css",
+    "static/js/main.f422e13d.js"
+  ]
+}
